@@ -1,0 +1,143 @@
+'use strict';
+const $ = selector => document.querySelector(selector);
+const playlist = [...document.querySelectorAll('.playlist a')];
+const chapters = [...document.querySelectorAll('.timeline a')];
+const screenPlayer = $('#screen');
+const descriptions = [
+  $('#context').textContent,
+  'Vom Titel über die Profilauswahl bis zu Emre und Mira am Revier. Für diese Vorschau wurde die Ladezeit gekürzt.',
+  'Vom Typic über den Markt bis zur Bergstation. Der zeitgesteuerte Durchlauf wurde in Unreal aufgenommen und für die Tour geschnitten.',
+  'Ausschnitt aus der Gameplay-Tour. Emre steigt am Brunnen aus. Ein Blick aufs Rathaus, die Stadtkarte und das Journal.',
+  'Die letzte Etappe der Gameplay-Tour führt aus den Gassen hinauf zum Turmberg.'
+];
+let requestedTime = null;
+function seek() {
+  if (requestedTime !== null && screenPlayer.readyState >= 1) {
+    screenPlayer.currentTime = requestedTime;
+    requestedTime = null;
+  }
+}
+screenPlayer.addEventListener('loadedmetadata', seek);
+screenPlayer.addEventListener('timeupdate', () => {
+  const tour = playlist[2].hasAttribute('aria-current');
+  const current = tour ? chapters.filter(a => screenPlayer.currentTime >= Number(a.hash.split('-')[1])).pop() : null;
+  for (const link of chapters) {
+    if (link === current) link.setAttribute('aria-current', 'time');
+    else link.removeAttribute('aria-current');
+  }
+});
+function selectFilm(hash, autoplay) {
+  const chapter = chapters.find(a => a.hash === hash);
+  const film = playlist.find(a => a.hash === (chapter ? '#gameplay' : hash));
+  if (!film) return false;
+  const src = 'video/' + film.dataset.source + '.mp4';
+  const changed = screenPlayer.getAttribute('src') !== src;
+  if (changed) {
+    screenPlayer.pause();
+    screenPlayer.poster = film.querySelector('img').src;
+    screenPlayer.src = src;
+  }
+  screenPlayer.setAttribute('aria-label', film.querySelector('b').firstChild.textContent);
+  requestedTime = chapter ? Number(chapter.hash.split('-')[1]) : 0;
+  if (autoplay || chapter) screenPlayer.preload = 'metadata';
+  if (changed || (chapter && !screenPlayer.readyState)) screenPlayer.load();
+  seek();
+  for (const a of playlist) {
+    if (a === film) a.setAttribute('aria-current', 'true');
+    else a.removeAttribute('aria-current');
+  }
+  $('#raw').href = src;
+  $('#context').textContent = descriptions[playlist.indexOf(film)];
+  if (autoplay) screenPlayer.play().catch(() => {});
+  screenPlayer.scrollIntoView({block:'start',behavior:autoplay?'auto':'instant'});
+  return true;
+}
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (!link || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  if (selectFilm(link.hash,true)) {
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null,'',link.hash);
+  }
+});
+window.addEventListener('hashchange',()=>selectFilm(location.hash,false));
+if (location.hash) selectFilm(location.hash,false);
+
+const series = {
+  'Story': [
+    ['revier','Amthausstraße 11'], ['torbogen','Der Weg aus dem Hof'], ['emre','Emre'],
+    ['mira','Mira'], ['wiedersehen','Wiedersehen am Revier'], ['beweis','Kamera 02'],
+    ['tasche','Die rote Tasche'], ['murats','Murat’s Bar'], ['rappen','Der Rappen'],
+    ['wagen','KA DS 227'], ['rueckspiegel','Blaulicht im Rückspiegel'], ['tor','Durchs Basler Tor']
+  ],
+  'Gameplay': [
+    ['typic','Vor dem Typic'], ['tresen','Am Tresen'], ['tram','Zurück auf der Straße'],
+    ['fahrt','Fahrt in die Altstadt'], ['pfinztal','Pfinztalstraße'], ['gasse','Blick auf die Schienen'],
+    ['gleise','Auf Augenhöhe mit der Tram'], ['frischemarkt','Vor dem Frischemarkt'], ['markt','Am Marktbrunnen'],
+    ['karte','Die Stadtkarte'], ['journal','Offene Aufgaben'], ['bergfahrt','Raus aus der Stadt'],
+    ['serpentinen','Die Serpentinen'], ['oben','Ankunft am Turmberg']
+  ],
+  'Intro & Stadt': [
+    ['auswahl','Profilauswahl'], ['optionen','Spieloptionen'], ['altstadt','Über den Dächern'],
+    ['rathaus','Rathaus und Stadtkirche'], ['linie-1','Linie 1'], ['karlsburg','Karlsburg'],
+    ['pfinz','Am Wasser'], ['turmberg','Blick auf den Turmberg'], ['turm','Unter der badischen Fahne'],
+    ['terrasse','Abend am Belvedere']
+  ]
+};
+const shots = Object.entries(series).flatMap(([group,items]) =>
+  items.map(([name,caption])=>({group,caption,src:'bilder/'+name+'.jpg'})));
+const modal = $('#lightbox');
+let visible = shots;
+let currentIndex = 0;
+function show(index) {
+  currentIndex = (index+visible.length)%visible.length;
+  const {src,caption,group} = visible[currentIndex];
+  $('#photo').src = src;
+  $('#photo').alt = caption;
+  $('#caption').textContent = caption;
+  $('#counter').textContent = group + ' · ' + (currentIndex+1) + ' / ' + visible.length;
+  if (!modal.open) {
+    screenPlayer.pause();
+    modal.showModal();
+  }
+}
+function filter(group) {
+  visible = group === 'Alle' ? shots : shots.filter(a=>a.group===group);
+  for (const b of $('#filters').children) b.setAttribute('aria-pressed',String(b.dataset.group===group));
+  $('#grid').replaceChildren(...visible.map(({src,caption},index)=>{
+    const tile = document.createElement('button');
+    tile.className = 'tile';
+    const photo = document.createElement('img');
+    photo.loading = 'lazy';
+    photo.decoding = 'async';
+    photo.alt = '';
+    photo.src = src;
+    const label = document.createElement('span');
+    label.textContent = caption;
+    tile.append(photo,label);
+    tile.addEventListener('click',()=>show(index));
+    return tile;
+  }));
+}
+for (const group of ['Alle',...Object.keys(series)]) {
+  const button = document.createElement('button');
+  button.dataset.group = group;
+  button.textContent = group + ' · ' + (series[group] || shots).length;
+  button.addEventListener('click',()=>filter(group));
+  $('#filters').append(button);
+}
+filter('Alle');
+$('#close').addEventListener('click',()=>modal.close());
+$('#prev').addEventListener('click',()=>show(currentIndex-1));
+$('#next-button').addEventListener('click',()=>show(currentIndex+1));
+modal.addEventListener('click',e=>{ if(e.target === modal) modal.close(); });
+modal.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight') show(currentIndex+1);
+  if(e.key==='ArrowLeft') show(currentIndex-1);
+});
+let startX;
+$('#photo').addEventListener('touchstart',e=>{startX=e.touches[0].clientX;},{passive:true});
+$('#photo').addEventListener('touchend',e=>{
+  const delta = e.changedTouches[0].clientX-startX;
+  if(Math.abs(delta)>48) show(currentIndex+(delta<0?1:-1));
+},{passive:true});

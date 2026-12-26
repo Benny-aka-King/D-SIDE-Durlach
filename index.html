@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0e10">
+  <title>D-SIDE — 76227 Durlach · Unser Revier</title>
+  <meta name="description" content="Vier Stunden im Verhör. Ein fremder Mann in Emres BMW. Entdecke die Durlacher Geschichte, den Trailer und die Gameplay-Tour durch die Windows-Alpha.">
+  <meta property="og:title" content="D-SIDE — 76227 Durlach">
+  <meta property="og:description" content="Unser Revier. Ein Einzelspielerspiel aus Karlsruhe-Durlach. Mit Trailer, Gameplay und Drehbuch.">
+  <meta property="og:image" content="https://benny-aka-king.github.io/D-SIDE-Durlach/bilder/altstadt.jpg">
+  <link rel="preload" href="bilder/emre.jpg" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#filme">Direkt zu den Filmen</a>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+    <symbol id="play" viewBox="0 0 24 24"><path d="M5 2 22 12 5 22Z" fill="currentColor"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+    <symbol id="crest" viewBox="0 0 40 30"><path fill="currentColor" fill-rule="evenodd" d="M9 0H26C46 0 42 30 20 30H0L6 10H15L11 22H21C29 22 33 8 24 8H7Z"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M8 3l9 9-9 9" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  </svg>
+  <header id="start">
+    <div class="wrap nav">
+      <a class="brand" href="#start" aria-label="D-SIDE Startseite"><svg><use href="#crest"/></svg> D-SIDE</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#filme">Filme</a><a href="#story">Story</a><a href="#galerie">Galerie</a>
+      </nav>
+      <a class="external" href="https://github.com/Benny-aka-King/D-SIDE-Durlach">GitHub <svg><use href="#arrow"/></svg></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="titre">
+      <img class="portrait" src="bilder/emre.jpg" alt="Emre vor dem Streifenwagen im Hof des Durlacher Polizeireviers">
+      <div class="wrap copy">
+        <p class="eyebrow"><span class="line"></span> Karlsruhe-Durlach · Spätsommer 2024</p>
+        <h1 id="titre">D-SIDE</h1>
+        <p class="subtitle">76227 <span>/</span> Unser Revier</p>
+        <p class="hook">Um 22:47 Uhr wirft ein Fremder eine rote Tasche in Emres BMW. Emre sitzt da schon seit fast drei Stunden im Verhör.</p>
+        <div class="actions">
+          <a class="cta" href="#trailer"><svg><use href="#play"/></svg> Trailer ansehen <span>0:52</span></a>
+          <a class="cta ghost" href="#gameplay"><svg><use href="#play"/></svg> Gameplay <span>2:00</span></a>
+        </div>
+      </div>
+      <div class="wrap strip"><span>Windows 64-Bit <i>/</i> Einzelspieler</span><span>Alpha <i>/</i> Build 16</span></div>
+    </section>
+    <section class="wrap chapter" id="filme" aria-labelledby="film-title">
+      <div class="section-title"><p class="eyebrow">01 <span class="line"></span> Filme</p>
+        <h2 id="film-title">Vom Typic zum Turmberg</h2>
+      </div>
+      <div class="cinema">
+        <div class="player">
+          <video id="screen" controls playsinline preload="none" src="video/Trailer.mp4" poster="bilder/altstadt.jpg" aria-label="Ankündigungstrailer"></video>
+          <div class="now"><p id="context" aria-live="polite">Der Ankündigungstrailer aus Build 15 erzählt von Emres Alibi und der Flucht durchs Basler Tor.</p>
+            <a id="raw" class="external" href="video/Trailer.mp4">MP4 <svg><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <nav class="playlist" aria-label="Film auswählen">
+          <a href="#trailer" data-source="Trailer" aria-current="true"><img src="bilder/altstadt.jpg" alt=""><b>Trailer<small>Build 15 · Film</small></b><time>0:52</time></a>
+          <a href="#spielstart" data-source="Spielstart"><img src="bilder/auswahl.jpg" alt=""><b>Spielstart<small>Build 16 · Einstieg</small></b><time>0:40</time></a>
+          <a href="#gameplay" data-source="Gameplay-Tour"><img src="bilder/fahrt.jpg" alt=""><b>Gameplay-Tour<small>Build 16 · Fahrt</small></b><time>2:00</time></a>
+          <a href="#marktplatz" data-source="Marktplatz"><img src="bilder/markt.jpg" alt=""><b>Marktplatz<small>Aus der Tour</small></b><time>0:27</time></a>
+          <a href="#turmberg" data-source="Turmberg"><img src="bilder/serpentinen.jpg" alt=""><b>Turmberg<small>Aus der Tour</small></b><time>0:26</time></a>
+        </nav>
+      </div>
+      <div class="timeline">
+        <h3>Kapitel der Gameplay-Tour</h3>
+        <nav aria-label="Direkt zur Spielszene">
+          <a href="#gameplay-7"><time>0:07</time>Ins Typic</a>
+          <a href="#gameplay-17"><time>0:17</time>Losfahren</a>
+          <a href="#gameplay-47"><time>0:47</time>Am Markt</a>
+          <a href="#gameplay-55"><time>0:55</time>Stadtkarte</a>
+          <a href="#gameplay-62"><time>1:02</time>Journal</a>
+          <a href="#gameplay-94"><time>1:34</time>Turmberg</a>
+        </nav>
+      </div>
+      <noscript><p>Weitere Filme als MP4 · <a href="video/Spielstart.mp4">Spielstart</a> · <a href="video/Gameplay-Tour.mp4">Gameplay</a> · <a href="video/Marktplatz.mp4">Markt</a> · <a href="video/Turmberg.mp4">Turmberg</a></p></noscript>
+    </section>
+    <section id="story" class="story" aria-labelledby="story-title">
+      <div class="wrap story-grid">
+        <figure><img src="bilder/beweis.jpg" alt="Auf Miras Handy zeigt die Tankstellenkamera den schwarzen BMW und die Sporttasche" loading="lazy"><figcaption>CAM 02 <i>/</i> Zapfsäule 3 <i>/</i> 22:47 Uhr</figcaption></figure>
+        <div>
+          <p class="eyebrow">02 <span class="line"></span> Die Geschichte</p>
+          <h2 id="story-title">Vier Stunden.<br>Ein Alibi.</h2>
+          <p>Mira wartet am Revier. Was sie Emre auf ihrem Handy zeigt, könnte ihn entlasten. Doch ausgerechnet in dem Moment, in dem der Fahrer aussteigt, springt die Aufnahme.</p>
+          <p>Am Brunnen hat Leyla den Mann mit der Tasche gesehen. Sie weiß, wo der Wagen steht. Jetzt fehlt Emre nur noch die ungeschnittene Aufnahme.</p>
+          <a class="textlink" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/blob/main/docs/Drehbuch.md">Drehbuch lesen <svg><use href="#arrow"/></svg></a>
+          <small>Erweiterte Regiefassung mit zusätzlichen Szenen und Dialogen. Enthält Spoiler.</small>
+        </div>
+      </div>
+    </section>
+    <section id="galerie" class="wrap chapter" aria-labelledby="gallery-title">
+      <div class="section-title"><p class="eyebrow">03 <span class="line"></span> Bilder</p>
+        <h2 id="gallery-title">Durlach in 36 Szenen</h2>
+      </div>
+      <div id="filters" aria-label="Bilder filtern" role="group"></div>
+      <div id="grid"></div>
+      <noscript><a href="https://github.com/Benny-aka-King/D-SIDE-Durlach/tree/main/bilder">Alle Aufnahmen auf GitHub ansehen</a></noscript>
+    </section>
+    <aside class="wrap about" aria-labelledby="about-title">
+      <div><p class="eyebrow">04 <span class="line"></span> Entwicklungsstand</p><h2 id="about-title">Windows-Alpha</h2></div>
+      <div><p>Build 16 hat drei lokale Profile. Du spielst Emre, erkundest Durlach zu Fuß oder im Wagen und kannst am Rappen den Auftrag „Die Kopie“ annehmen. Die Profile speichern Einstellungen und Respekt. Nach einem Neustart beginnt die Geschichte wieder am Revier.</p>
+      <p>Die Clips und Bilder zeigen den aktuellen Stand dieser Ausgabe. Einen öffentlichen Spieldownload gibt es noch nicht. Die Stadt ist vereinfacht nachgebaut. Alle Figuren und Ereignisse sind erfunden.</p></div>
+    </aside>
+  </main>
+  <footer class="wrap"><a class="brand" href="#start"><svg><use href="#crest"/></svg> D-SIDE</a>
+    <a class="external" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/blob/main/docs/Quellen.md">Quellen &amp; Credits <svg><use href="#arrow"/></svg></a>
+    <a href="#start">Nach oben ↑</a>
+  </footer>
+  <dialog id="lightbox" aria-label="Vergrößerte Aufnahme">
+    <div class="viewer">
+      <button id="close" aria-label="Schließen">×</button>
+      <img id="photo" alt="">
+      <div class="controls">
+        <button id="prev" aria-label="Vorheriges Bild"><svg><use href="#next"/></svg></button>
+        <div aria-live="polite"><strong id="caption"></strong><small id="counter"></small></div>
+        <button id="next-button" aria-label="Nächstes Bild"><svg><use href="#next"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
