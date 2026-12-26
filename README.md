@@ -56,6 +56,14 @@ In Build 16 erkundest du Durlach zu Fuß und im Wagen. Alle drei lokalen Profile
 
 Dieses Repository enthält die öffentliche Präsentation. Ein Spieldownload ist noch nicht verfügbar. Der Entwicklungscode bleibt privat.
 
+## Du kennst Durlach?
+
+Welche Ecke hast du sofort erkannt? Welche Abbiegung fühlt sich falsch an? Beschreib uns den Standort und die Blickrichtung. Auch eine Zeitangabe aus dem Gameplay-Video hilft.
+
+**[Ort korrigieren, Fehler melden oder Spielidee einreichen](https://github.com/Benny-aka-King/D-SIDE-Durlach/issues/new/choose)** · [Alle Rückmeldungen](https://github.com/Benny-aka-King/D-SIDE-Durlach/issues)
+
+GitHub-Meldungen sind öffentlich. Lass private Anschriften, Kontaktdaten und vollständige Protokolle weg.
+
 [![Blick vom Belvedere über Durlach](bilder/terrasse.jpg)](https://benny-aka-king.github.io/D-SIDE-Durlach/#galerie)
 
 **[Zur Projektseite](https://benny-aka-king.github.io/D-SIDE-Durlach/)** · [Alle Aufnahmen](bilder/) · [Quellen und Credits](docs/Quellen.md)
