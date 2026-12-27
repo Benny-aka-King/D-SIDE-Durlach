@@ -149,3 +149,14 @@ summary{font-weight:650;cursor:pointer}summary:hover,summary::marker{color:var(-
 @media(max-width:410px){.nav nav a:nth-child(4){display:none}.eyebrow{letter-spacing:.03em}.actions .cta{font-size:13px}}
 
 @media(min-width:1000px){.player{position:sticky;top:24px;align-self:start}.playlist a{padding-block:10px}.playlist a:nth-child(3){margin-top:16px;border-top:1px solid var(--edge)}}
+
+.highlights h3 span{color:var(--amber);font:600 .85rem Consolas,monospace;margin-left:.6em}
+.timeline nav{align-items:stretch}
+.timeline time{letter-spacing:.04em}
+.archive{margin-top:20px;color:var(--soft)}
+.archive[open] nav{margin-top:14px}
+.archive summary{width:fit-content;padding:6px 0}
+summary:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+@media(max-width:980px) and (min-width:681px){.playlist{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:360px){.timeline time{letter-spacing:0;font-size:10px}.timeline a{font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img{transition:none}}

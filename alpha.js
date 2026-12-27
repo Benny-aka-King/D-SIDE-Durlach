@@ -13,6 +13,20 @@ const descriptions = [
   'Die letzte Etappe der Gameplay-Tour führt aus den Gassen hinauf zum Turmberg.'
 ];
 let requestedTime = null;
+let captionsOn = false;
+function chapterFilm(link) {
+  return link.hash.slice(0, link.hash.lastIndexOf('-'));
+}
+function markTime() {
+  const film = playlist.find(a => a.hasAttribute('aria-current'));
+  const time = requestedTime ?? screenPlayer.currentTime;
+  const current = chapters.filter(a => chapterFilm(a) === film?.hash &&
+    time >= Number(a.hash.split('-')[1])).pop();
+  for (const link of chapters) {
+    if (link === current) link.setAttribute('aria-current', 'time');
+    else link.removeAttribute('aria-current');
+  }
+}
 function seek() {
   if (requestedTime !== null && screenPlayer.readyState >= 1) {
     screenPlayer.currentTime = requestedTime;
@@ -20,49 +34,50 @@ function seek() {
   }
 }
 screenPlayer.addEventListener('loadedmetadata', seek);
-screenPlayer.addEventListener('timeupdate', () => {
-  const tour = playlist.find(a=>a.hash==='#gameplay').hasAttribute('aria-current');
-  const current = tour ? chapters.filter(a => screenPlayer.currentTime >= Number(a.hash.split('-')[1])).pop() : null;
-  for (const link of chapters) {
-    if (link === current) link.setAttribute('aria-current', 'time');
-    else link.removeAttribute('aria-current');
-  }
-});
+screenPlayer.addEventListener('timeupdate', markTime);
 function selectFilm(hash, autoplay) {
   const chapter = chapters.find(a => a.hash === hash);
-  const film = playlist.find(a => a.hash === (chapter ? '#gameplay' : hash));
+  const film = playlist.find(a => a.hash === (chapter ? chapterFilm(chapter) : hash));
   if (!film) return false;
   const src = (['#salva','#aba'].includes(film.hash)?'alpha/':'video/') + film.dataset.source + '.mp4';
   const changed = screenPlayer.getAttribute('src') !== src;
   if (changed) {
     screenPlayer.pause();
     screenPlayer.poster = film.querySelector('img').src;
-    const wasOn = screenPlayer.textTracks[0]?.mode === 'showing';
+    if (screenPlayer.textTracks[0]) captionsOn = screenPlayer.textTracks[0].mode === 'showing';
     screenPlayer.querySelectorAll('track').forEach(t=>t.remove());
     screenPlayer.src = src;
     if (['#salva','#aba'].includes(film.hash)) {
       const t = document.createElement('track');
       t.kind='captions'; t.srclang='de'; t.label='Deutsch';
-      t.src=src.replace('.mp4','.vtt'); t.default=wasOn;
+      t.src=src.replace('.mp4','.vtt'); t.default=captionsOn;
       screenPlayer.append(t);
-      if (wasOn) t.track.mode='showing';
+      if (captionsOn) t.track.mode='showing';
     }
   }
   screenPlayer.setAttribute('aria-label', film.querySelector('b').firstChild.textContent);
   requestedTime = chapter ? Number(chapter.hash.split('-')[1]) : 0;
   if (autoplay || chapter) screenPlayer.preload = 'metadata';
-  if (chapter && !changed && !screenPlayer.readyState) screenPlayer.load();
+  if (chapter) {
+    const archive = chapter.closest('details');
+    if (archive) archive.open = true;
+    if (!screenPlayer.readyState) screenPlayer.load();
+  }
   seek();
   for (const a of playlist) {
     if (a === film) a.setAttribute('aria-current', 'true');
     else a.removeAttribute('aria-current');
   }
+  markTime();
   const raw = $('#raw').cloneNode(true);
   raw.setAttribute('href', src);
   raw.setAttribute('aria-label', film.querySelector('b').firstChild.textContent + ' als MP4 öffnen');
   $('#raw').replaceWith(raw);
   $('#context').textContent = descriptions[playlist.indexOf(film)];
-  if (autoplay) screenPlayer.play().catch(() => {});
+  if (autoplay) {
+    screenPlayer.focus({preventScroll:true});
+    screenPlayer.play().catch(() => {});
+  }
   screenPlayer.scrollIntoView({block:'start',behavior:autoplay?'auto':'instant'});
   return true;
 }

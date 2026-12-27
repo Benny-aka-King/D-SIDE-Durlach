@@ -35,7 +35,12 @@ Bei „Zwei Wagen“ führt die Spur vom Foto über Spind 7 am Scheck-in Center 
 
 [Turmbergbahn und Salva · 0:38](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva) · [Aba und der Dietrich · 0:26](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba)
 
-Die beiden Clips laufen in Full HD mit Spielton. Die Eingaben wurden für die Aufnahme automatisiert.
+Die beiden Clips laufen in Full HD mit Spielton und zuschaltbaren deutschen Untertiteln. Für die Aufnahme wurden die Eingaben automatisiert. Ein Szenenlink öffnet den Film an der angegebenen Stelle.
+
+| Szene | Einstieg | Entscheidung | Ausgang |
+|---|---|---|---|
+| Kelterstraße 1 | [0:04 · Die Abfuhr](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba-4) | [0:12 · Geld auf den Tisch](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba-12) | [0:16 · Der Kauf](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba-16) |
+| Turmberg | [0:02 · Die Auffahrt](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva-2) | [0:19 · Am Ausgang](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva-19) | [0:27 · Der Kampf](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva-27) |
 
 ## Archiv der ersten fünf Filme
 
