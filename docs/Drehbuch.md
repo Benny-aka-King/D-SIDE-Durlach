@@ -1,6 +1,161 @@
 # D-SIDE · 76227 Durlach
 
-## Unser Revier
+**Unser Revier · Drehbuch der Windows-Alpha 21**
+
+[Spielseite](https://benny-aka-king.github.io/D-SIDE-Durlach/) · [Aba und der Dietrich](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba) · [Turmbergbahn und Salva](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva)
+
+**Spoiler für beide Fälle.** Diese Regiefassung verbindet die spielbaren Aufträge. Die Dialoge und Kameraanweisungen sind für den Film ausgeschrieben. In der Alpha werden Teile der Geschichte durch Text vermittelt. Die Kameraaufnahmen im direkten Vergleich und der Raum hinter Salva sind noch nicht als Filmszenen umgesetzt.
+
+*Alle Figuren und Ereignisse sind erfunden. Reale Geschäfte und ihre Beschäftigten haben mit der Handlung nichts zu tun.*
+
+## Akt I · Die fehlenden Sekunden
+
+**29. August 2024, kurz vor Mitternacht · Revier, Amthausstraße 11**
+
+Die Beifahrertür eines Streifenwagens fällt ins Schloss. Emre kommt durch den Torbogen. Als Mira ihn umarmt, knistert in seiner Jackentasche das Vernehmungsprotokoll. Vier Stunden, von acht bis zwölf. Emre hat die Nase voll.
+
+> **EMRE**  
+> Vier Stunden für nichts. Die haben den Falschen erwischt.
+
+Mira schiebt ihm ihr Handy hin. Auf dem Display läuft das Video vom Überfall. Rechts im Bild steht ein schwarzer BMW. An der Stoßstange klebt ein Streifen silbernes Band. Emre kennt den Kratzer darunter.
+
+**CAM 02 · ZAPFSAEULE 3 · 22:47 Uhr**
+
+Die Fahrertür geht auf. Der Timecode überspringt drei Sekunden. Jetzt sieht man nur noch einen Rücken. Eine rote Sporttasche fliegt auf den Rücksitz. Das Kennzeichen bleibt scharf. **KA DS 227.**
+
+> **MIRA**  
+> Lies mir mal die Uhrzeit vor.
+>
+> **EMRE**  
+> Da saß ich seit fast drei Stunden drin.
+>
+> **MIRA**  
+> Eben. Einer wollte, dass sie deinen Wagen finden. Und dass du ihn nicht wegfahren kannst.
+
+Mira hat Leyla eine Aufnahme der Tasche geschickt. Auf dem Display steht das Bild still. Über der schwarzen Naht am Tragegriff hören wir schon die Stimme vom Markt.
+
+> **LEYLA**  
+> Da! Das ist meine Tasche!
+
+**Marktbrunnen · Blick auf die Pfinztalstraße**
+
+Leyla streicht mit dem Daumen genau über die Naht. Den Gurt hat sie selbst geflickt. Sie hat den Mann mit der Tasche Richtung Frischemarkt rennen sehen. Dort steht der BMW jetzt, die Tür angelehnt. Die Tasche fehlt. Auf dem Beifahrersitz liegt die abgerissene Ecke eines Fotos. Sie zeigt die Heckscheibe seines BMW. Im Glas spiegelt sich ein zweiter Wagen.
+
+Emre steckt das Stück Papier in die Hülle seines Handys. Der Schlüssel steckt noch. Mira springt auf den Beifahrersitz. Im Rückspiegel blitzt es blau. Die Linie 1 fährt an, Emre zieht hinter ihr vorbei und biegt Richtung Basler Tor ab.
+
+## Akt II · Wer die Aufnahme hat
+
+**Typic oder Murat’s Bar**
+
+Die Bahn klingelt draußen, drinnen hört man bloß die Gläser zittern. Der Besoffene am Durchgang hebt den Kopf.
+
+> **BESOFFENER**  
+> Ey, was glotzt du so beschissen? Hast du ’n Problem oder ist das dein normales Gesicht?
+
+Wer sich auf ihn einlässt, muss die Schlägerei gewinnen. Wer an ihm vorbeigeht, findet den Richtigen in der Ecke. Beide Wege führen zur selben Spur. Der Mann mit der Tasche hat im Schlossgarten einen Kurier bezahlt. In der Ottostraße hat er den Wagen gewechselt. Seine Ablage am Rappen ist verschlossen.
+
+**Kelterstraße 1 · Schlüsselladen**
+
+Über dem Ladenfenster hängt ein orangefarbenes Schild. Die Tür geht gerade weit genug auf, um an die Theke zu kommen. Der Verkäufer schaltet die Fräse ab. Erst jetzt hört man, wie der Schlüsselbund an der Tür gegen die Scheibe tickt.
+
+> **VERKÄUFER**  
+> Tür zu, es zieht. Was willst du?
+>
+> **EMRE**  
+> Ich brauch ’nen Dietrich.
+>
+> **VERKÄUFER**  
+> Junge, ich mach Schlüssel, keine Karriere-Hilfe für Kleinkriminelle. Hau ab.
+
+Emre kann es mit einer Ausrede versuchen oder damit drohen, zur Konkurrenz zu gehen. Der Verkäufer hat auf beides eine Antwort. Erst das Geld auf dem Tresen bringt ihn dazu, die Schublade aufzuziehen.
+
+> **EMRE**  
+> Hör auf zu labern, nimm den Schein und gib mir das Drecksding.
+>
+> **VERKÄUFER**  
+> Boah, du nervst wie Hölle. Gib her die Kohle.
+
+**Im Spiel** kostet der Dietrich 15 Dollar. Das Werkzeug bleibt im Inventar. [Die Verhandlung ansehen](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba).
+
+**Schlossgarten und Ottostraße**
+
+Der Hektische steht zu nah an der Laterne. Jedes Mal, wenn ein Rad durch den Kies fährt, dreht er sich um. Der zweite Mann sitzt im Schatten und lässt Emre zu sich kommen. Wer bezahlt, kann in Ruhe fragen. Wer Stress sucht oder einen der beiden abziehen will, riskiert einen Kampf und die Aufmerksamkeit des ganzen Parks.
+
+Der Name, der fällt, ist Riko. Die zweite Spur führt in die Ottostraße. Dort erinnert man sich an eine rote Tasche, die von einem Kofferraum in den anderen gewandert ist. Und an den Typen, der dabei jedes Mal die Handschuhe gewechselt hat.
+
+## Akt III · Der Rappen
+
+**Die Ablage**
+
+Emre öffnet die Ablage mit dem Dietrich. Die Tasche ist da. Innen im Futter steckt der Datenträger mit der ungeschnittenen Aufnahme. Mira öffnet den Ausschnitt, den sie vor dem Revier gesehen haben. Emre startet das Original daneben.
+
+Diesmal steigt der Mann aus. Auf der Beifahrerseite wartet Riko. Er rückt die rote Tasche ins Licht der Kamera, geht zwei Schritte zurück und prüft das Bild auf seinem Handy.
+
+> **EMRE**  
+> Der hat die Tasche da dreimal reingestellt. Bis man mein Kennzeichen lesen konnte.
+
+Während alle nach dem BMW suchen, soll oben auf dem Turmberg die eigentliche Übergabe laufen. Emres Wagen ist die falsche Spur. Sein Aufenthalt im Revier hat Riko Zeit verschafft. Bis Emre mit seinem Alibi durchdringt, soll das Geschäft längst gelaufen sein.
+
+Mira bekommt eine Kopie. Emre behält das Original. Beim Schließen des Ordners sieht er eine einzelne Bilddatei. Dasselbe Foto wie der Fetzen in seiner Handyhülle. Er schickt sie sich aufs Handy.
+
+## Finale · Nur geladene Gäste
+
+**Talstation, dann Bergstation**
+
+Der Eingang unten ist frei. Das Seil zieht an. Durch die Scheibe fällt Durlach zwischen den Bäumen zurück. Die Türen gehen oben auf. Erst jetzt tritt Salva vor den Ausgang. Neben dem Pfosten sitzt sein Hund.
+
+> **SALVA**  
+> Nein, ich bin der Salva, du kommst hier nicht raus. Hier kommen nur eingeladene Gäste rein.
+
+Im freien Spiel kann Emre kämpfen, 20 Dollar anbieten oder die Liste prüfen lassen. Im Finale kennt Salva seinen Namen schon. Geld und Liste helfen ihm hier nicht. Bei einer Niederlage wacht Emre unten wieder auf. Erst der Sieg öffnet den Weg.
+
+[Die Fahrt und den Kampf ansehen](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva).
+
+**Belvedere · Hinter der Tür**
+
+Ein langer Tisch, zwei leere Stühle. Riko nimmt das Handy vom Ohr. Emre legt das Protokoll neben den Datenträger. Aus dem Lautsprecher kommt Miras Stimme.
+
+> **MIRA**  
+> Riko? Guck mal, was ich dir geschickt hab.
+
+Drei Telefone auf dem Tisch vibrieren fast gleichzeitig. Auf jedem läuft derselbe Ausschnitt. Riko sieht zu den beiden Männern am Fenster. Keiner sieht zurück.
+
+> **RIKO**  
+> Was willst du jetzt? Geld?
+>
+> **EMRE**  
+> Den Schlüssel. Du hast noch meinen zweiten.
+
+Riko schiebt ihn über die Tischplatte. Emre nimmt ihn, geht raus und lehnt sich neben Mira ans Geländer.
+
+> **EMRE**  
+> Unser Revier.
+
+**König von 76227.** Der Auftrag schließt ab. Durlach bleibt frei begehbar.
+
+## Danach · Zwei Wagen
+
+**Bäckerei neben dem Typic**
+
+Am nächsten Morgen zieht Emre sein Handy aus der Tasche. Die Ecke des Fotos rutscht aus der Hülle. Nila dreht das Papier um.
+
+> **NILA**  
+> Dein Rücklicht kenn ich. Aber seit wann hat dein BMW zwei Kennzeichen?
+
+Bei dm lässt Emre das ganze Bild ausdrucken. Neben dem BMW steht ein zweiter Wagen. Derya und Jasmin in der Ottostraße erkennen ihn aus unterschiedlichen Blickwinkeln. Eine kennt den Wagen. Die andere hat gesehen, wer nach der Übergabe mit dem Schlüssel zum Scheck-in Center gegangen ist.
+
+**Spind 7 · Bahnhof Durlach**
+
+Im Spind liegt der Beleg. Am Bahnhof warten zwei Nachrichten. Die eine ist vom Revier, die andere von einer Reporterin.
+
+> **MIRA**  
+> Wenn du das jetzt rausschickst, steht morgen auch dein Name dabei.
+
+Hier entscheidet der Spieler. Gibt Emre den Beleg am Revier ab oder spielt er ihn der Presse zu? Die Entscheidung bleibt im Profil erhalten.
+
+---
+
+## Archiv · Unser Revier · Filmfassung Build 15
 
 **Erweiterte Regiefassung · 52 Sekunden · Nacht vom 29. auf den 30. August 2024**
 
@@ -80,7 +235,7 @@ Im Wasser der Pfinz wird aus dem Blau der Nacht das erste Gold des Morgens. Übe
 
 ---
 
-### Was davon spielt man in der Alpha?
+### Was davon spielte man in Build 16?
 
 Das Drehbuch verdichtet den Fall für den Trailer. In **Build 16** beginnt Emres Geschichte am Revier. Mira führt ihn zu Leyla am Markt. Von dort geht es zum schwarzen Wagen vor dem Frischemarkt.
 

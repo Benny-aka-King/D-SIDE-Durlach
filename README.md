@@ -29,6 +29,8 @@ Mira zeigt dir die kaputte Aufnahme, Leyla kennt den Standort des Wagens. Hör d
 
 Bei „Zwei Wagen“ führt die Spur vom Foto über Spind 7 am Scheck-in Center bis zum Bahnhof. Du entscheidest, wer den Beweis bekommt. Zu jedem der drei lokalen Profile gehören Geld, Inventar, Aufgaben und Position.
 
+[Drehbuch zu beiden Fällen lesen](docs/Drehbuch.md) · Enthält das Ende, zusätzliche Filmszenen und die frühe Trailerfassung.
+
 ## Direkt aus Build 21
 
 [Turmbergbahn und Salva · 0:38](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva) · [Aba und der Dietrich · 0:26](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba)
