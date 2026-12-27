@@ -9,7 +9,13 @@ Die Handlung spielt in einer freien Interpretation von Karlsruhe-Durlach im Spä
 - **Stadt Karlsruhe** · [3D-Gebäudemodell der Stadt Karlsruhe](https://transparenz.karlsruhe.de/dataset/3d-gebaudemodell-der-stadt-karlsruhe) · [Creative Commons Namensnennung 4.0 International](https://creativecommons.org/licenses/by/4.0/). Aus dem Datensatz `20260927_citygml.zip` stammen Gebäudedaten. Für das Spiel wurden sie räumlich zugeschnitten, gefiltert, gedreht, in ein lokales Koordinatensystem überführt, trianguliert und ins Unreal-Format umgewandelt. Gelände, Fassaden und Sonderbauten wurden bearbeitet oder ergänzt. Die Stadt ist an der Produktion nicht beteiligt.
 - **Ortsinformationen** © [OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright). Die Spielkarte vereinfacht Wege, Steigungen und Verkehrsabläufe. Die virtuelle Linie 1 fährt nach eigenem Takt.
 
-## Film und Spiel
+## Build 21
+
+Die zehn Aufnahmen in der Galerie unter „Build 21“ stammen aus der neuen Unreal-Karte in 2560 × 1440. Die beiden neuen Full-HD-Filme stammen aus einem zeitgesteuerten Unreal-Durchlauf der Karte mit dem Spielton. Die frühere Galerie und die fünf Archivfilme zeigen ältere Versionen. Das öffentliche Modell des Türstehers ist eine eigene Spielfigur.
+
+Die Oberflächen verwenden aufbereitete CC0-Texturen von Poly Haven, [Cobblestone 05](https://polyhaven.com/a/cobblestone_05) und [Concrete Wall 007](https://polyhaven.com/a/concrete_wall_007). [Nutzungsbedingungen](https://polyhaven.com/license). Im Autoradio laufen sechs mit OpenAI Sound für das Spiel produzierte Instrumentalstücke. Die vollständigen Hinweise zur Laufzeit stehen im Paket.
+
+## Film und Spiel · Archiv
 
 Die 36 Bilder sind Einzelbilder der veröffentlichten Filme. Die Ansicht von Emres Handy, die rote Tasche, Murat’s Bar, der Wagen am Frischemarkt, der Rückspiegel und die Tordurchfahrt stammen aus dem Trailer. Die anderen Motive stammen aus Spielstart und Tour.
 

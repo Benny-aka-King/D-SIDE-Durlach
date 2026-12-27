@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c0e10">
-  <title>D-SIDE — 76227 Durlach · Unser Revier</title>
-  <meta name="description" content="Vier Stunden im Verhör. Ein fremder Mann in Emres BMW. Entdecke die Durlacher Geschichte, den Trailer und die Gameplay-Tour durch die Windows-Alpha.">
+  <title>D-SIDE · 76227 Durlach — Windows-Alpha 21</title>
+  <meta name="description" content="Dein BMW. Seine Beute. Spiel Emres Story in Karlsruhe-Durlach. Schau dir Durlach in der ersten Windows-Alpha an und gib uns Feedback.">
   <meta property="og:title" content="D-SIDE — 76227 Durlach">
-  <meta property="og:description" content="Unser Revier. Ein Einzelspielerspiel aus Karlsruhe-Durlach. Mit Trailer, Gameplay und Drehbuch.">
-  <meta property="og:image" content="https://benny-aka-king.github.io/D-SIDE-Durlach/bilder/altstadt.jpg">
-  <link rel="preload" href="bilder/emre.jpg" as="image">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="app.js"></script>
+  <meta property="og:description" content="Dein BMW. Seine Beute. Die erste Windows-Alpha aus Karlsruhe-Durlach.">
+  <meta property="og:image" content="https://benny-aka-king.github.io/D-SIDE-Durlach/alpha/abend.webp">
+  <link rel="preload" href="alpha/abend.webp" as="image">
+  <link rel="stylesheet" href="alpha.css">
+  <script defer src="alpha.js"></script>
 </head>
 <body>
   <a class="skip" href="#filme">Direkt zu den Filmen</a>
@@ -25,39 +25,41 @@
     <div class="wrap nav">
       <a class="brand" href="#start" aria-label="D-SIDE Startseite"><svg><use href="#crest"/></svg> D-SIDE</a>
       <nav aria-label="Hauptnavigation">
-        <a href="#filme">Filme</a><a href="#story">Story</a><a href="#galerie">Galerie</a>
+        <a href="#filme">Filme</a><a href="#story">Story</a><a href="#galerie">Stadt</a><a href="#stand">Roadmap</a>
       </nav>
-      <a class="external" href="https://github.com/Benny-aka-King/D-SIDE-Durlach">GitHub <svg><use href="#arrow"/></svg></a>
+      <a class="external" href="#spielen">Spielen <svg><use href="#arrow"/></svg></a>
     </div>
   </header>
   <main>
     <section class="hero" aria-labelledby="titre">
-      <img class="portrait" src="bilder/emre.jpg" alt="Emre vor dem Streifenwagen im Hof des Durlacher Polizeireviers">
+      <img class="portrait" src="alpha/abend.webp" alt="Abendlicht auf der Pfinztalstraße vor dem Typic im Spiel">
       <div class="wrap copy">
-        <p class="eyebrow"><span class="line"></span> Karlsruhe-Durlach · Spätsommer 2024</p>
+        <p class="eyebrow"><span class="line"></span> Karlsruhe-Durlach &nbsp; / &nbsp; Spätsommer 2024</p>
         <h1 id="titre">D-SIDE</h1>
         <p class="subtitle">76227 <span>/</span> Unser Revier</p>
-        <p class="hook">Um 22:47 Uhr wirft ein Fremder eine rote Tasche in Emres BMW. Emre sitzt da schon seit fast drei Stunden im Verhör.</p>
+        <p class="hook">Dein BMW. Seine Beute. Um 22:47 Uhr wirft einer eine rote Tasche in deinen Wagen. Du sitzt da längst im Verhör.</p>
         <div class="actions">
-          <a class="cta" href="#trailer"><svg><use href="#play"/></svg> Trailer ansehen <span>0:52</span></a>
-          <a class="cta ghost" href="#gameplay"><svg><use href="#play"/></svg> Gameplay <span>2:00</span></a>
-        </div>
+          <a class="cta" href="#spielen">Windows-Alpha <span>Vorschau</span></a>
+          <a class="cta ghost" href="#salva"><svg><use href="#play"/></svg> Salva <span>0:38</span></a>
+        </div><a class="setup" href="#spielen">Spiel starten &amp; Tasten ansehen →</a>
       </div>
-      <div class="wrap strip"><span>Windows 64-Bit <i>/</i> Einzelspieler</span><span>Alpha <i>/</i> Build 16</span></div>
+      <div class="wrap strip"><span>Windows 64-Bit <i>/</i> Einzelspieler</span><span>Erste öffentliche Alpha <i>/</i> Build 21</span></div>
     </section>
     <section class="wrap chapter" id="filme" aria-labelledby="film-title">
-      <div class="section-title"><p class="eyebrow">01 <span class="line"></span> Filme</p>
-        <h2 id="film-title">Vom Typic zum Turmberg</h2>
+      <div class="section-title"><p class="eyebrow">01 <span class="line"></span> Spielaufnahmen · Build 21 und Archiv</p>
+        <h2 id="film-title">Vom Laden auf den Berg</h2>
       </div>
       <div class="cinema">
         <div class="player">
-          <video id="screen" controls playsinline preload="none" src="video/Trailer.mp4" poster="bilder/altstadt.jpg" aria-label="Ankündigungstrailer"></video>
-          <div class="now"><p id="context" aria-live="polite">Der Ankündigungstrailer aus Build 15 erzählt von Emres Alibi und der Flucht durchs Basler Tor.</p>
-            <a id="raw" class="external" href="video/Trailer.mp4">MP4 <svg><use href="#arrow"/></svg></a>
+          <video id="screen" controls playsinline preload="none" src="alpha/Berg.mp4" poster="alpha/salva.webp" aria-label="Turmbergbahn und Salva"><track kind="captions" label="Deutsch" srclang="de" src="alpha/Berg.vtt"></video>
+          <div class="now"><p id="context" aria-live="polite">Oben wartet Salva mit Hund und Gästeliste. Emre entscheidet sich für den Kampf. Automatisierter Durchlauf mit Spielton und zuschaltbaren Untertiteln.</p>
+            <a id="raw" class="external" href="alpha/Berg.mp4">MP4 <svg><use href="#arrow"/></svg></a>
           </div>
         </div>
         <nav class="playlist" aria-label="Film auswählen">
-          <a href="#trailer" data-source="Trailer" aria-current="true"><img src="bilder/altstadt.jpg" alt=""><b>Trailer<small>Build 15 · Film</small></b><time>0:52</time></a>
+          <a href="#salva" data-source="Berg" aria-current="true"><img src="alpha/salva.webp" alt=""><b>Turmbergbahn<small>Build 21 · Salva</small></b><time>0:38</time></a>
+          <a href="#aba" data-source="Aba"><img src="alpha/aba.webp" alt=""><b>Der Dietrich<small>Build 21 · Aba</small></b><time>0:26</time></a>
+          <a href="#trailer" data-source="Trailer"><img src="bilder/altstadt.jpg" alt=""><b>Trailer<small>Build 15 · Film</small></b><time>0:52</time></a>
           <a href="#spielstart" data-source="Spielstart"><img src="bilder/auswahl.jpg" alt=""><b>Spielstart<small>Build 16 · Einstieg</small></b><time>0:40</time></a>
           <a href="#gameplay" data-source="Gameplay-Tour"><img src="bilder/fahrt.jpg" alt=""><b>Gameplay-Tour<small>Build 16 · Fahrt</small></b><time>2:00</time></a>
           <a href="#marktplatz" data-source="Marktplatz"><img src="bilder/markt.jpg" alt=""><b>Marktplatz<small>Aus der Tour</small></b><time>0:27</time></a>
@@ -65,7 +67,7 @@
         </nav>
       </div>
       <div class="timeline">
-        <h3>Kapitel der Gameplay-Tour</h3>
+        <h3>Gameplay-Tour · Archiv 16</h3>
         <nav aria-label="Direkt zur Spielszene">
           <a href="#gameplay-7"><time>0:07</time>Ins Typic</a>
           <a href="#gameplay-17"><time>0:17</time>Losfahren</a>
@@ -82,28 +84,48 @@
         <figure><img src="bilder/beweis.jpg" alt="Auf Miras Handy zeigt die Tankstellenkamera den schwarzen BMW und die Sporttasche" loading="lazy"><figcaption>CAM 02 <i>/</i> Zapfsäule 3 <i>/</i> 22:47 Uhr</figcaption></figure>
         <div>
           <p class="eyebrow">02 <span class="line"></span> Die Geschichte</p>
-          <h2 id="story-title">Vier Stunden.<br>Ein Alibi.</h2>
-          <p>Mira wartet am Revier. Was sie Emre auf ihrem Handy zeigt, könnte ihn entlasten. Doch ausgerechnet in dem Moment, in dem der Fahrer aussteigt, springt die Aufnahme.</p>
-          <p>Am Brunnen hat Leyla den Mann mit der Tasche gesehen. Sie weiß, wo der Wagen steht. Jetzt fehlt Emre nur noch die ungeschnittene Aufnahme.</p>
-          <a class="textlink" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/blob/main/docs/Drehbuch.md">Drehbuch lesen <svg><use href="#arrow"/></svg></a>
+          <h2 id="story-title">Wer hängt dir<br>das an?</h2>
+          <p>Am Revier drückt dir Mira ihr Handy in die Hand. Man sieht die Tasche, den Wagen und genau da, wo das Gesicht sein müsste, springt die Aufnahme.</p>
+          <p>Leyla hat den Kerl am Markt gesehen. Im Typic und bei Murat’s hast du die Wahl. Hör dem Richtigen zu oder fang dir am Tresen eine ein. Dann geht’s zu den Dealern im Schlossgarten und in die Ottostraße.</p>
+          <details><summary>Die Spur bis zum Gipfel verfolgen</summary><p>Für die Ablage am Rappen brauchst du einen Dietrich. Der Typ im Schlüsselladen will dich gleich wieder rausschmeißen. Überzeug ihn. Die ungeschnittene Aufnahme zeigt, wer dich als Sündenbock ausgesucht hat.</p>
+          <p>Schick Mira den Beweis und steig in die Turmbergbahn. Oben stellt sich Salva vor den Ausgang. Erst wenn er liegt, kommst du an die Hintermänner.</p>
+          <p>In „Zwei Wagen“ führt ein Foto über dm und Spind 7 am Scheck-in Center zum Bahnhof. Gibst du den Beleg der Polizei oder stellst du die Bilder ins Netz?</p></details>
+          <a class="textlink" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/blob/main/docs/Drehbuch.md">Frühe Drehbuchfassung <svg><use href="#arrow"/></svg></a>
           <small>Erweiterte Regiefassung mit zusätzlichen Szenen und Dialogen. Enthält Spoiler.</small>
         </div>
       </div>
     </section>
     <section id="galerie" class="wrap chapter" aria-labelledby="gallery-title">
-      <div class="section-title"><p class="eyebrow">03 <span class="line"></span> Bilder</p>
-        <h2 id="gallery-title">Durlach in 36 Szenen</h2>
+      <div class="section-title"><p class="eyebrow">03 <span class="line"></span> 10 neue Spielansichten · 36 Archivbilder</p>
+        <h2 id="gallery-title">Durlach nach dem Regen</h2>
       </div>
       <div id="filters" aria-label="Bilder filtern" role="group"></div>
       <div id="grid"></div>
       <noscript><a href="https://github.com/Benny-aka-King/D-SIDE-Durlach/tree/main/bilder">Alle Aufnahmen auf GitHub ansehen</a></noscript>
     </section>
-    <aside id="mitmachen" class="wrap about" aria-labelledby="about-title">
-      <div><p class="eyebrow">04 <span class="line"></span> Entwicklungsstand</p><h2 id="about-title">Windows-Alpha</h2></div>
-      <div><p>Build 16 hat drei lokale Profile. Du spielst Emre, erkundest Durlach zu Fuß oder im Wagen und kannst am Rappen den Auftrag „Die Kopie“ annehmen. Die Profile speichern Einstellungen und Respekt. Nach einem Neustart beginnt die Geschichte wieder am Revier.</p>
-      <p>Die Clips und Bilder zeigen den aktuellen Stand dieser Ausgabe. Einen öffentlichen Spieldownload gibt es noch nicht. Die Stadt ist vereinfacht nachgebaut. Alle Figuren und Ereignisse sind erfunden.</p>
-      <a class="textlink" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/issues/new/choose">Fehler melden oder eine Durlach-Idee einreichen <svg><use href="#arrow"/></svg></a></div>
+    <aside class="wrap about" id="spielen" aria-labelledby="about-title">
+      <div><p class="eyebrow">04 <span class="line"></span> Build 21 · PC</p>
+        <h2 id="about-title">Deine erste<br>Runde.</h2><p>Für erwachsene Testspieler. Unsignierte Windows-Alpha, Einzelspieler, deutsche Dialoge.</p>
+        <a class="cta" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/releases">Zur Release-Seite ↗</a><p>Das Windows-Paket wird gerade hochgeladen.</p>
+        
+      </div>
+      <div><h3>Los geht’s am Revier.</h3>
+        <p>Entpacke das ZIP vollständig in einen beschreibbaren Ordner. Öffne <b>D-SIDE.exe</b>, wähle dein Profil und drücke „Spielen“. Lass für den ersten Start 1920 × 1080 im Fenster mit 30 FPS eingestellt.</p>
+        <dl class="keys"><dt>W A S D</dt><dd>Gehen oder fahren</dd><dt>F</dt><dd>Ein- und aussteigen</dd><dt>M halten</dt><dd>Orte mit ← und → auswählen, mit Enter markieren</dd><dt>J / F5</dt><dd>Journal öffnen / Spiel speichern</dd><dt>Y</dt><dd>Leute ansprechen</dd><dt>B / Q halten</dt><dd>Radio umschalten / Senderliste öffnen</dd></dl>
+        <details><summary>System, Prüfsumme und bekannte Probleme</summary>
+          <p>Windows x64, DirectX 12, Visual C++ x64, .NET Framework 4.8 und H.264/AAC. Die Unreal-Laufzeit ist im Paket. Alle Tasten stehen in START.txt.</p>
+          <p>Der erste Start und das Beenden können bei hoher Last mehrere Minuten dauern. Starte das Spiel in dieser Zeit nur einmal. Vor dem Schließen draußen mit F5 sichern.</p>
+          <p>SHA-256</p><code>9b0585a3b957c59a0f595957a6e899d2c986a2b1358b33ac06434b6f49980b3d</code></details>
+      </div>
     </aside>
+    <section class="wrap roadmap" id="stand" aria-labelledby="roadtitle">
+      <p class="eyebrow">05 <span class="line"></span> Roadmap</p><h2 id="roadtitle">Was läuft im Viertel?</h2>
+      <div class="row"><h3>In der Alpha</h3><p>Emres Fall mit dem Rappen und Salva, der zweite Auftrag „Zwei Wagen“, Gespräche im Typic und in Murat’s Bar, der Dietrich bei Aba und die Dealer im Schlossgarten. Drei lokale Profile sichern auch Geld, Inventar, Aufgaben und Position.</p></div>
+      <div class="row"><h3>Auf der Karte</h3><p>37 Ziele führen dich durch Durlach. Schau am Markt, an der Karlsburg, beim Basler Tor und am Turmbergbad vorbei. Weiter draußen liegen die Ottostraße, der Rote Platz in Durlach-Aue, Jet und Aral, Autoböhler, Aldi mit Parkplatz, das Pfaff-Areal und der Bahnhof. Einige Orte dienen bisher als Kulisse.</p></div>
+      <div class="row"><h3>Als Nächstes</h3><p>Flüssigere Kämpfe, ausdrucksstärkere Gesichter und Hände, gleichbleibende Stimmen, kürzere Wartezeiten und mehr begehbare Läden. Das Radio spielt bislang sechs Instrumentals. Englische Rap-Vocals über Durlach sind geplant.</p></div>
+      <div class="row" id="mitmachen"><h3>Du kennst die Ecke?</h3><div><p>Welche Fassade stimmt noch nicht? Wo kommst du in der Mission nicht weiter? Schreib uns den Ort, die letzte Aktion und was dann passiert ist.</p><a class="textlink" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/issues/new/choose">Fehler melden oder Idee schicken ↗</a></div></div>
+      <p class="disclaimer">D-SIDE spielt im Spätsommer 2024. Straßen und Gebäude sind für das Spiel vereinfacht. Alle Personen und Ereignisse sind erfunden. Reale Geschäfte und ihre Beschäftigten sind an der Handlung nicht beteiligt.</p>
+    </section>
   </main>
   <footer class="wrap"><a class="brand" href="#start"><svg><use href="#crest"/></svg> D-SIDE</a>
     <a class="external" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/blob/main/docs/Quellen.md">Quellen &amp; Credits <svg><use href="#arrow"/></svg></a>

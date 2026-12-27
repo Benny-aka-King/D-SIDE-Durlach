@@ -1,26 +1,41 @@
 # D-SIDE — 76227 Durlach
 
-**Unser Revier** · Einzelspieler · Windows 64-Bit · Alpha, Build 16
+**Unser Revier · Erste öffentliche Windows-Alpha · Build 21**
 
-[![Durlachs Altstadt im Abendlicht, Blick auf Stadtkirche und Rathaus](bilder/altstadt.jpg)](https://benny-aka-king.github.io/D-SIDE-Durlach/)
+[![Die Pfinztalstraße nach dem Regen in Build 21](alpha/abend.webp)](https://benny-aka-king.github.io/D-SIDE-Durlach/)
 
-**[▶ Trailer ansehen](https://benny-aka-king.github.io/D-SIDE-Durlach/#trailer)** · **[▶ Zwei Minuten Gameplay](https://benny-aka-king.github.io/D-SIDE-Durlach/#gameplay)** · **[36 Bilder ansehen](https://benny-aka-king.github.io/D-SIDE-Durlach/#galerie)** · **[Drehbuch lesen](docs/Drehbuch.md)**
+**Windows-Paket im Upload** · [Spielseite und Galerie](https://benny-aka-king.github.io/D-SIDE-Durlach/) · [Feedback geben](https://github.com/Benny-aka-King/D-SIDE-Durlach/issues/new/choose)
 
-## Das Alibi
+Um 22:47 Uhr wirft ein Fremder eine rote Tasche in deinen BMW. Du sitzt seit Stunden im Verhör. Finde heraus, wer die Kamera an der Tanke geschnitten hat und warum die Leute auf dem Turmberg ausgerechnet dich brauchen.
 
-29. August 2024, 22:47 Uhr. An Zapfsäule drei wirft ein Mann eine rote Sporttasche in einen schwarzen BMW. Auf der Aufnahme ist das Kennzeichen gut zu lesen. **KA DS 227**. Emres Wagen.
+## Start in drei Schritten
 
-Um diese Uhrzeit sitzt Emre schon seit fast drei Stunden im Verhör.
+1. **D-SIDE-21-Windows.zip** laden und komplett in einen beschreibbaren Ordner entpacken. Die automatisch erzeugten GitHub-Archive der Website enthalten kein Spiel.
+2. **D-SIDE.exe** öffnen. Beim ersten Start 1920 × 1080 im Fenster mit 30 FPS verwenden. Den gesamten Ordner zusammenlassen.
+3. Profil wählen und „Spielen“ drücken. **M** halten für die Karte mit 37 Zielen. **J** öffnet das Journal. **F5** speichert auf der Straße und im Wagen.
 
-| ![Emre vor dem Revier](bilder/emre.jpg) | ![Mira wartet vor dem Revier](bilder/mira.jpg) | ![Die Aufnahme auf Miras Handy](bilder/beweis.jpg) |
-|---|---|---|
-| Emre | Mira | Kamera 02 |
+Windows x64, DirectX 12, Visual C++ x64, .NET Framework 4.8 und H.264/AAC. Die Laufzeit liegt bei. Weitere Tasten stehen in START.txt. Die Testversion ist unsigniert und richtet sich an Erwachsene.
 
-Als Emre um Mitternacht rauskommt, wartet Mira mit dem Video auf ihn. Leyla hat den Mann am Markt gesehen und weiß, wo der Wagen steht. Jetzt müssen die beiden an die vollständige Aufnahme kommen.
+**Bekannte Einschränkungen**  
+Laden und Beenden können unter Last mehrere Minuten dauern. Bitte nur einmal starten. Figuren, Sprachausgabe und Performance bleiben in Arbeit. Die Umgebung ist für das Spiel vereinfacht. Der Spielquellcode bleibt privat.
 
-Die [erweiterte Regiefassung](docs/Drehbuch.md) erzählt, wie der Beweis seinen Weg vom Tresen in Murat’s Bar bis zum Messingkasten am Rappen findet. Sie enthält zusätzliche Szenen und Dialoge sowie das Ende der Geschichte.
+SHA-256 · `9b0585a3b957c59a0f595957a6e899d2c986a2b1358b33ac06434b6f49980b3d`
 
-## Fünf Filme
+## Zwei Spuren durch Durlach
+
+Mira zeigt dir die kaputte Aufnahme, Leyla kennt den Standort des Wagens. Hör dich im Typic oder bei Murat’s um. Du brauchst die Infos aus dem Schlossgarten und der Ottostraße sowie den Dietrich vom Schlüsselladen. Beim Rappen kommt das Original ans Licht. Mit der Turmbergbahn geht es hoch zu Salva.
+
+[![Schlüsseldienst Aba in der Kelterstraße](alpha/aba.webp)](https://benny-aka-king.github.io/D-SIDE-Durlach/#story)
+
+Bei „Zwei Wagen“ führt die Spur vom Foto über Spind 7 am Scheck-in Center bis zum Bahnhof. Du entscheidest, wer den Beweis bekommt. Zu jedem der drei lokalen Profile gehören Geld, Inventar, Aufgaben und Position.
+
+## Direkt aus Build 21
+
+[Turmbergbahn und Salva · 0:38](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva) · [Aba und der Dietrich · 0:26](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba)
+
+Die beiden Clips laufen in Full HD mit Spielton. Die Eingaben wurden für die Aufnahme automatisiert.
+
+## Archiv der ersten fünf Filme
 
 Ein Klick auf den Titel öffnet den Videoplayer. Über die letzte Spalte erreichst du die jeweilige MP4-Datei.
 
@@ -42,20 +57,6 @@ Die Gameplay-Tour zeigt einen zeitgesteuerten, geschnittenen Durchlauf in Unreal
 | [![Stadtkarte](bilder/karte.jpg)](https://benny-aka-king.github.io/D-SIDE-Durlach/#gameplay-55) | [![Aufgabenjournal](bilder/journal.jpg)](https://benny-aka-king.github.io/D-SIDE-Durlach/#gameplay-62) | [![Serpentinen](bilder/serpentinen.jpg)](https://benny-aka-king.github.io/D-SIDE-Durlach/#gameplay-94) |
 | [0:55 · Stadtkarte](https://benny-aka-king.github.io/D-SIDE-Durlach/#gameplay-55) | [1:02 · Journal](https://benny-aka-king.github.io/D-SIDE-Durlach/#gameplay-62) | [1:34 · Turmberg](https://benny-aka-king.github.io/D-SIDE-Durlach/#gameplay-94) |
 
-## Die Kopie
-
-Am Eingang zum Rappen beginnt ein eigenständiger Auftrag. Emre soll für Mira die Aufnahme sichern. Im Typic kopiert er sie auf eine SD-Karte. Die Übergabe findet an der Tür des Rappen statt. Links neben dem Eingang hängt der Messingkasten.
-
-| ![Der Rappen](bilder/rappen.jpg) | ![Das Typic](bilder/typic.jpg) | ![Murat’s Bar](bilder/murats.jpg) |
-|---|---|---|
-| Der Rappen | Typic | Murat’s Bar |
-
-## Stand der Alpha
-
-In Build 16 erkundest du Durlach zu Fuß und im Wagen. Alle drei lokalen Profile spielen Emre. Einstellungen und Respekt bleiben gespeichert. Die Geschichte beginnt nach einem Neustart wieder am Revier. Die Straßen und Gebäude sind für das Spiel vereinfacht.
-
-Dieses Repository enthält die öffentliche Präsentation. Ein Spieldownload ist noch nicht verfügbar. Der Entwicklungscode bleibt privat.
-
 ## Du kennst Durlach?
 
 Welche Ecke hast du sofort erkannt? Welche Abbiegung fühlt sich falsch an? Beschreib uns den Standort und die Blickrichtung. Auch eine Zeitangabe aus dem Gameplay-Video hilft.
@@ -66,6 +67,6 @@ GitHub-Meldungen sind öffentlich. Lass private Anschriften, Kontaktdaten und vo
 
 [![Blick vom Belvedere über Durlach](bilder/terrasse.jpg)](https://benny-aka-king.github.io/D-SIDE-Durlach/#galerie)
 
-**[Zur Projektseite](https://benny-aka-king.github.io/D-SIDE-Durlach/)** · [Alle Aufnahmen](bilder/) · [Quellen und Credits](docs/Quellen.md)
+**[Zur Projektseite](https://benny-aka-king.github.io/D-SIDE-Durlach/)** · [Ältere Aufnahmen](bilder/) · [Quellen und Credits](docs/Quellen.md)
 
 *Handlung und Figuren sind frei erfunden. Reale Gebäude und Lokale dienen als Kulisse.*
