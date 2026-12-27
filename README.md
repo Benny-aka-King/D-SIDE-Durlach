@@ -4,20 +4,25 @@
 
 [![Die Pfinztalstraße nach dem Regen in Build 21](alpha/abend.webp)](https://benny-aka-king.github.io/D-SIDE-Durlach/)
 
-[Windows-Alpha · Verfügbarkeit und Start](https://benny-aka-king.github.io/D-SIDE-Durlach/#spielen) · [Spielseite und Galerie](https://benny-aka-king.github.io/D-SIDE-Durlach/) · [Feedback geben](https://github.com/Benny-aka-King/D-SIDE-Durlach/issues/new/choose)
+[Windows-Alpha herunterladen · 1,10 GB](https://github.com/Benny-aka-King/D-SIDE-Durlach/releases/download/v0.1.0-alpha.21/D-SIDE-21-Windows.zip) · [Spielseite und Galerie](https://benny-aka-king.github.io/D-SIDE-Durlach/) · [Feedback geben](https://github.com/Benny-aka-King/D-SIDE-Durlach/issues/new/choose)
 
 Um 22:47 Uhr wirft ein Fremder eine rote Tasche in deinen BMW. Du sitzt seit Stunden im Verhör. Finde heraus, wer die Kamera an der Tanke geschnitten hat und warum die Leute auf dem Turmberg ausgerechnet dich brauchen.
 
-## Start nach Freigabe des Downloads
+## So startest du die Windows-Alpha
 
-1. **D-SIDE-21-Windows.zip** laden und komplett in einen beschreibbaren Ordner entpacken. Die automatisch erzeugten GitHub-Archive der Website enthalten kein Spiel.
+1. [D-SIDE-21-Windows.zip](https://github.com/Benny-aka-King/D-SIDE-Durlach/releases/download/v0.1.0-alpha.21/D-SIDE-21-Windows.zip) laden und komplett in einen beschreibbaren Ordner entpacken. Die automatisch erzeugten GitHub-Archive der Website enthalten kein Spiel.
 2. **D-SIDE.exe** öffnen. Beim ersten Start 1920 × 1080 im Fenster mit 30 FPS verwenden. Den gesamten Ordner zusammenlassen.
 3. Profil wählen und „Spielen“ drücken. **M** halten für die Karte mit 37 Zielen. **J** öffnet das Journal. **F5** speichert auf der Straße und im Wagen.
 
 Windows x64, DirectX 12, Visual C++ x64, .NET Framework 4.8 und H.264/AAC. Die Laufzeit liegt bei. Weitere Tasten stehen in START.txt. Die Testversion ist unsigniert und richtet sich an Erwachsene.
 
+**Die Filmszenen selbst spielen**  
+Sobald du dich frei bewegen kannst, steig mit **F** aus und schließe die Karte. Mit **K** kommst du zum Schlüsselshop, mit **4** zur Talstation. **E** öffnet die Tür oder bringt dich in die Bahn. [Die Tasten für Kauf, Dialog und Kampf findest du unter „Die beiden Filmszenen selbst spielen“.](https://benny-aka-king.github.io/D-SIDE-Durlach/#spielen)
+
 **Bekannte Einschränkungen**  
-Laden und Beenden können unter Last mehrere Minuten dauern. Bitte nur einmal starten. Figuren, Sprachausgabe und Performance bleiben in Arbeit. Die Umgebung ist für das Spiel vereinfacht. Der Spielquellcode bleibt privat.
+Laden und Beenden können unter Last mehrere Minuten dauern. Im ersten Durchlauf können Bildruckler und kurze Tonaussetzer auftreten. Bitte nur einmal starten. Figuren, Sprachausgabe und Performance bleiben in Arbeit. Die Umgebung ist für das Spiel vereinfacht. Der Spielquellcode bleibt privat.
+
+[Versionshinweise](https://github.com/Benny-aka-King/D-SIDE-Durlach/releases/tag/v0.1.0-alpha.21) · [SHA-256 herunterladen](https://github.com/Benny-aka-King/D-SIDE-Durlach/releases/download/v0.1.0-alpha.21/D-SIDE-21-Windows.zip.sha256)
 
 SHA-256 · `9b0585a3b957c59a0f595957a6e899d2c986a2b1358b33ac06434b6f49980b3d`
 

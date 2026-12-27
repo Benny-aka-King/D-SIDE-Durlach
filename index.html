@@ -12,7 +12,6 @@
   <link rel="preload" href="alpha/abend.webp" as="image">
   <link rel="stylesheet" href="alpha.css?v=21.4">
   <script defer src="alpha.js?v=21.4"></script>
-  <script defer src="freigabe21.js?v=21.4"></script>
 </head>
 <body>
   <a class="skip" href="#filme">Direkt zu den Filmen</a>
@@ -28,7 +27,7 @@
       <nav aria-label="Hauptnavigation">
         <a href="#filme">Filme</a><a href="#story">Story</a><a href="#galerie">Stadt</a><a href="#stand">Roadmap</a>
       </nav>
-      <a class="external" id="alpha-nav" href="#spielen">Windows <svg><use href="#arrow"/></svg></a>
+      <a class="external" id="alpha-nav" href="#spielen">Spielen <svg><use href="#arrow"/></svg></a>
     </div>
   </header>
   <main>
@@ -40,9 +39,9 @@
         <p class="subtitle">76227 <span>/</span> Unser Revier</p>
         <p class="hook">Dein BMW. Seine Beute. Um 22:47 Uhr wirft einer eine rote Tasche in deinen Wagen. Du sitzt da längst im Verhör.</p>
         <div class="actions">
-          <a class="cta" href="#trailer"><svg><use href="#play"/></svg> Alpha-Trailer <span>0:52</span></a>
-          <a class="cta ghost" href="#salva"><svg><use href="#play"/></svg> Bahn &amp; Salva <span>0:38</span></a>
-        </div><a class="setup" id="setup-link" href="#spielen">Zur Windows-Alpha &amp; Steuerung →</a>
+          <a class="cta" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/releases/download/v0.1.0-alpha.21/D-SIDE-21-Windows.zip">Windows-Alpha ↓ <span>1,10 GB</span></a>
+          <a class="cta ghost" href="#trailer"><svg><use href="#play"/></svg> Trailer <span>0:52</span></a>
+        </div><a class="setup" id="setup-link" href="#spielen">Spielstart, Steuerung und bekannte Probleme →</a>
       </div>
       <div class="wrap strip"><span>Windows 64-Bit <i>/</i> Einzelspieler</span><span>Windows-Alpha <i>/</i> Build 21</span></div>
     </section>
@@ -119,18 +118,24 @@
     <aside class="wrap about" id="spielen" aria-labelledby="about-title">
       <div><p class="eyebrow">04 <span class="line"></span> Build 21 · PC</p>
         <h2 id="about-title">Deine erste<br>Runde.</h2><p>Für erwachsene Testspieler. Unsignierte Windows-Alpha, Einzelspieler, deutsche Dialoge.</p>
-        <p id="package-info" aria-live="polite">Der Download für Build 21 ist noch in Vorbereitung. Die beiden Spielaufnahmen und der Trailer sind bereits verfügbar.</p>
-        <a id="windows-zip" class="cta" hidden style="display:none">ZIP herunterladen ↓ <span>1,10 GB</span></a>
-        <p><a class="setup" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/releases">Versionen auf GitHub ↗</a></p>
+        <p id="package-info">Build 21 ist als ZIP für Windows verfügbar. Darin findest du das Spiel, die Laufzeit und eine Anleitung. Für Download und Entpacken zusammen brauchst du rund 3 GB freien Speicher.</p>
+        <a id="windows-zip" class="cta" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/releases/download/v0.1.0-alpha.21/D-SIDE-21-Windows.zip">ZIP herunterladen ↓ <span>1,10 GB</span></a>
+        <p><a class="setup" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/releases/tag/v0.1.0-alpha.21">Versionshinweise auf GitHub ↗</a></p>
         
       </div>
       <div><h3>Los geht’s am Revier.</h3>
-        <p>Entpacke das ZIP vollständig in einen beschreibbaren Ordner. Öffne <b>D-SIDE.exe</b>, wähle dein Profil und drücke „Spielen“. Lass für den ersten Start 1920 × 1080 im Fenster mit 30 FPS eingestellt.</p>
-        <dl class="keys"><dt>W A S D</dt><dd>Gehen oder fahren</dd><dt>F</dt><dd>Ein- und aussteigen</dd><dt>M halten</dt><dd>Orte mit ← und → auswählen, mit Enter markieren</dd><dt>J / F5</dt><dd>Journal öffnen / Spiel speichern</dd><dt>Y</dt><dd>Leute ansprechen</dd><dt>B / Q halten</dt><dd>Radio umschalten / Senderliste öffnen</dd></dl>
+        <p>Entpacke das ZIP vollständig in einen beschreibbaren Ordner. Öffne <b>D-SIDE.exe</b>, wähle dein Profil und drücke „Spielen“. Starte im Fenster mit 1920 × 1080 und 30 FPS. Beim ersten Durchlauf kann das Bild ruckeln und der Ton kurz aussetzen.</p>
+        <dl class="keys"><dt>W A S D</dt><dd>Gehen oder fahren</dd><dt>F</dt><dd>Ein- und aussteigen</dd><dt>M halten</dt><dd>Orte mit ← und → auswählen, mit Enter markieren</dd><dt>J / F5</dt><dd>Journal öffnen / Spiel speichern</dd><dt>F8</dt><dd>Zu Fuß zum markierten Ort reisen</dd><dt>Y / E</dt><dd>Passanten ansprechen / eintreten</dd><dt>B / Q halten</dt><dd>Radio an oder aus / Senderliste öffnen</dd><dt>, / . / N</dt><dd>Sender zurück / weiter / nächster Titel</dd></dl>
+        <details><summary>Die beiden Filmszenen selbst spielen</summary>
+          <p>Warte bis zur freien Bewegung. Halte den Wagen an, steig mit <b>F</b> aus und schließe die Karte. Die folgenden Tasten gelten draußen zu Fuß.</p>
+          <p><b>Schlüsselshop</b> · <b>K</b> bringt dich in die Kelterstraße. Mit <b>E</b> gehst du rein. An der Theke fragst du mit <b>Q</b> nach dem Dietrich. Wähle eine Antwort mit <b>1</b>, <b>2</b> oder <b>3</b>. Erst wenn der Verkäufer einlenkt, bestätigst du den Kauf für 15 Dollar mit <b>Q</b>. Über die Vordertür mit <b>E</b> wieder raus.</p>
+          <p><b>Turmbergbahn</b> · Drücke <b>4</b> für die Talstation und steig mit <b>E</b> ein. Oben wartest du Salvas Ansage ab. Im freien Spiel kannst du kämpfen, 20 Dollar zahlen oder dich auf die Gästeliste berufen. Im Storyfinale musst du gewinnen.</p>
+          <dl class="keys"><dt>1</dt><dd>Kampf wählen</dd><dt>J / K</dt><dd>Jab / Schwinger</dd><dt>L / Strg links</dt><dd>Blocken</dd><dt>Leertaste</dt><dd>Ausweichen</dd></dl>
+        </details>
         <details><summary>System, Prüfsumme und bekannte Probleme</summary>
           <p>Windows x64, DirectX 12, Visual C++ x64, .NET Framework 4.8 und H.264/AAC. Die Unreal-Laufzeit ist im Paket. Alle Tasten stehen in START.txt.</p>
-          <p>Der erste Start und das Beenden können bei hoher Last mehrere Minuten dauern. Starte das Spiel in dieser Zeit nur einmal. Vor dem Schließen draußen mit F5 sichern.</p>
-          <p>SHA-256</p><code>9b0585a3b957c59a0f595957a6e899d2c986a2b1358b33ac06434b6f49980b3d</code></details>
+          <p>Der erste Start und das Beenden können bei hoher Last mehrere Minuten dauern. Starte das Spiel in dieser Zeit nur einmal. Vor dem Schließen draußen mit F5 sichern. Beim Wechsel auf eine neue Version den bisherigen Spielordner samt Spielständen behalten und die neue ZIP separat entpacken.</p>
+          <p><a class="setup" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/releases/download/v0.1.0-alpha.21/D-SIDE-21-Windows.zip.sha256">SHA-256-Prüfsumme herunterladen ↓</a></p><code>9b0585a3b957c59a0f595957a6e899d2c986a2b1358b33ac06434b6f49980b3d</code></details>
       </div>
     </aside>
     <section class="wrap roadmap" id="stand" aria-labelledby="roadtitle">
