@@ -2,7 +2,7 @@
 
 **Unser Revier · Drehbuch der Windows-Alpha 21**
 
-[Spielseite](https://benny-aka-king.github.io/D-SIDE-Durlach/) · [Aba und der Dietrich](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba) · [Turmbergbahn und Salva](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva)
+[Spielseite](https://benny-aka-king.github.io/D-SIDE-Durlach/) · [Alpha-Trailer](https://benny-aka-king.github.io/D-SIDE-Durlach/#trailer) · [Aba und der Dietrich](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba) · [Turmbergbahn und Salva](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva)
 
 **Spoiler für beide Fälle.** Diese Regiefassung verbindet die spielbaren Aufträge. Die Dialoge und Kameraanweisungen sind für den Film ausgeschrieben. In der Alpha werden Teile der Geschichte durch Text vermittelt. Die Kameraaufnahmen im direkten Vergleich und der Raum hinter Salva sind noch nicht als Filmszenen umgesetzt.
 
@@ -159,7 +159,7 @@ Hier entscheidet der Spieler. Gibt Emre den Beleg am Revier ab oder spielt er ih
 
 **Erweiterte Regiefassung · 52 Sekunden · Nacht vom 29. auf den 30. August 2024**
 
-Diese Fassung ergänzt die Handlung und die Dialoge des [Trailers aus Build 15](https://benny-aka-king.github.io/D-SIDE-Durlach/#trailer). Sie verrät, was mit der Kopie passiert.
+Diese Fassung ergänzt die Handlung und die Dialoge des [Trailers aus Build 15](https://benny-aka-king.github.io/D-SIDE-Durlach/#film15). Sie verrät, was mit der Kopie passiert.
 
 Emres Wagen steht auf dem Video vom Überfall. Ausgerechnet die Polizei kann bezeugen, wo Emre zu der Zeit war. Auf Miras Handy fehlen die drei Sekunden, in denen der Fahrer aussteigt.
 

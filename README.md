@@ -31,6 +31,14 @@ Bei „Zwei Wagen“ führt die Spur vom Foto über Spind 7 am Scheck-in Center 
 
 [Drehbuch zu beiden Fällen lesen](docs/Drehbuch.md) · Enthält das Ende, zusätzliche Filmszenen und die frühe Trailerfassung.
 
+## Der Dietrich · Alpha-Trailer
+
+[![Der Dietrich · Alpha-Trailer](alpha/regen.webp)](https://benny-aka-king.github.io/D-SIDE-Durlach/#trailer)
+
+[52 Sekunden in Full HD](https://benny-aka-king.github.io/D-SIDE-Durlach/#trailer) · [MP4 mit Stereoton](alpha/Startfilm.mp4) · [Deutsche Untertitel](alpha/Startfilm.vtt)
+
+Der Trailer verbindet den Fall am Revier und die Fahrt durchs Basler Tor aus Build 15 mit dem Schlüsselshop, der Bergfahrt und Salva aus Build 21.
+
 ## Direkt aus Build 21
 
 [Turmbergbahn und Salva · 0:38](https://benny-aka-king.github.io/D-SIDE-Durlach/#salva) · [Aba und der Dietrich · 0:26](https://benny-aka-king.github.io/D-SIDE-Durlach/#aba)
@@ -48,7 +56,7 @@ Ein Klick auf den Titel öffnet den Videoplayer. Über die letzte Spalte erreich
 
 | Film | Dauer | Was du siehst | Datei |
 |---|---:|---|---|
-| [Ankündigungstrailer](https://benny-aka-king.github.io/D-SIDE-Durlach/#trailer) | 0:52 | Der Filmschnitt aus Build 15 mit Emre, Mira und der Flucht durchs Basler Tor. | [MP4](video/Trailer.mp4) |
+| [Ankündigungstrailer](https://benny-aka-king.github.io/D-SIDE-Durlach/#film15) | 0:52 | Der Filmschnitt aus Build 15 mit Emre, Mira und der Flucht durchs Basler Tor. | [MP4](video/Trailer.mp4) |
 | [Spielstart](https://benny-aka-king.github.io/D-SIDE-Durlach/#spielstart) | 0:40 | Titel, Profile, Optionen und Einstieg am Revier. Die Ladezeit ist gekürzt. | [MP4](video/Spielstart.mp4) |
 | [Gameplay-Tour](https://benny-aka-king.github.io/D-SIDE-Durlach/#gameplay) | 2:00 | Im Typic geht es los. Über die Altstadt und den Marktplatz führt die Fahrt zum Turmberg. | [MP4](video/Gameplay-Tour.mp4) |
 | [Marktplatz](https://benny-aka-king.github.io/D-SIDE-Durlach/#marktplatz) | 0:27 | Ausschnitt mit Brunnen, Stadtkarte und Journal. | [MP4](video/Marktplatz.mp4) |

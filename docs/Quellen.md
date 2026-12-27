@@ -15,6 +15,10 @@ Die zehn Aufnahmen in der Galerie unter „Build 21“ stammen aus der neuen Unr
 
 Die Oberflächen verwenden aufbereitete CC0-Texturen von Poly Haven, [Cobblestone 05](https://polyhaven.com/a/cobblestone_05) und [Concrete Wall 007](https://polyhaven.com/a/concrete_wall_007). [Nutzungsbedingungen](https://polyhaven.com/license). Im Autoradio laufen sechs mit OpenAI Sound für das Spiel produzierte Instrumentalstücke. Die vollständigen Hinweise zur Laufzeit stehen im Paket.
 
+## Der Dietrich · Alpha-Trailer
+
+[Der neue Schnitt](https://benny-aka-king.github.io/D-SIDE-Durlach/#trailer) dauert 52 Sekunden. Die Szenen am Revier, auf dem Markt und im Auto kommen aus dem früheren Trailer zu Build 15. Der Schlüsselhandel in der Kelterstraße, die Turmbergbahn und der Kampf gegen Salva stammen aus den Aufnahmen zu Build 21. Einzelne Einstellungen sind neu kadriert. Der Trailer nutzt eine separate Tonmischung. Im Player lassen sich deutsche Untertitel zuschalten.
+
 ## Film und Spiel · Archiv
 
 Die 36 Bilder sind Einzelbilder der veröffentlichten Filme. Die Ansicht von Emres Handy, die rote Tasche, Murat’s Bar, der Wagen am Frischemarkt, der Rückspiegel und die Tordurchfahrt stammen aus dem Trailer. Die anderen Motive stammen aus Spielstart und Tour.

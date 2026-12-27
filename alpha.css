@@ -148,7 +148,7 @@ summary{font-weight:650;cursor:pointer}summary:hover,summary::marker{color:var(-
 @media(max-width:680px){.hero .portrait{object-position:35% center;height:61%}.hero::after{background:linear-gradient(0deg,var(--ink) 39%,#0d0e10e8 51%,#100d0b38 80%,#0909097a)}.nav nav{gap:12px}.nav nav a{font-size:12px}.setup{font-size:13px}.copy{padding-bottom:86px}.hero .hook{max-width:100%}.cta{padding:9px 5px}.keys{font-size:14px;gap:9px 13px}.about .cta{padding-inline:19px}}
 @media(max-width:410px){.nav nav a:nth-child(4){display:none}.eyebrow{letter-spacing:.03em}.actions .cta{font-size:13px}}
 
-@media(min-width:1000px){.player{position:sticky;top:24px;align-self:start}.playlist a{padding-block:10px}.playlist a:nth-child(3){margin-top:16px;border-top:1px solid var(--edge)}}
+@media(min-width:1000px){.player{position:sticky;top:24px;align-self:start}.playlist a{padding-block:10px}.playlist a:nth-child(4){margin-top:16px;border-top:1px solid var(--edge)}}
 
 .highlights h3 span{color:var(--amber);font:600 .85rem Consolas,monospace;margin-left:.6em}
 .timeline nav{align-items:stretch}
@@ -160,3 +160,8 @@ summary:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
 @media(max-width:980px) and (min-width:681px){.playlist{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:360px){.timeline time{letter-spacing:0;font-size:10px}.timeline a{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img{transition:none}}
+
+.player,.playlist{min-width:0}
+.playlist b{overflow-wrap:anywhere}
+video::cue{color:#fff;background:rgba(0,0,0,.8);font-family:'Segoe UI',sans-serif}
+@media (min-width:1000px) and (max-height:680px){.player{position:static}}

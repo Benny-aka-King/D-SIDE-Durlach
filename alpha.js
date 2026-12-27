@@ -5,6 +5,7 @@ const chapters = [...document.querySelectorAll('.timeline a')];
 const screenPlayer = $('#screen');
 const descriptions = [
   $('#context').textContent,
+  'Oben wartet Salva mit Hund und Gästeliste. Emre entscheidet sich für den Kampf. Automatisierter Durchlauf mit Spielton und zuschaltbaren Untertiteln.',
   'Kelterstraße 1. Emre wählt den dritten Spruch und kauft den Dietrich für 15 Dollar. Automatisierter Durchlauf mit Spielton und zuschaltbaren Untertiteln.',
   'Der Ankündigungstrailer aus Build 15 erzählt von Emres Alibi und der Flucht durchs Basler Tor.',
   'Vom Titel über die Profilauswahl bis zu Emre und Mira am Revier. Für diese Vorschau wurde die Ladezeit gekürzt.',
@@ -39,7 +40,7 @@ function selectFilm(hash, autoplay) {
   const chapter = chapters.find(a => a.hash === hash);
   const film = playlist.find(a => a.hash === (chapter ? chapterFilm(chapter) : hash));
   if (!film) return false;
-  const src = (['#salva','#aba'].includes(film.hash)?'alpha/':'video/') + film.dataset.source + '.mp4';
+  const src = (['#salva','#aba','#trailer'].includes(film.hash)?'alpha/':'video/') + film.dataset.source + '.mp4';
   const changed = screenPlayer.getAttribute('src') !== src;
   if (changed) {
     screenPlayer.pause();
@@ -47,7 +48,7 @@ function selectFilm(hash, autoplay) {
     if (screenPlayer.textTracks[0]) captionsOn = screenPlayer.textTracks[0].mode === 'showing';
     screenPlayer.querySelectorAll('track').forEach(t=>t.remove());
     screenPlayer.src = src;
-    if (['#salva','#aba'].includes(film.hash)) {
+    if (['#salva','#aba','#trailer'].includes(film.hash)) {
       const t = document.createElement('track');
       t.kind='captions'; t.srclang='de'; t.label='Deutsch';
       t.src=src.replace('.mp4','.vtt'); t.default=captionsOn;
@@ -57,7 +58,7 @@ function selectFilm(hash, autoplay) {
   }
   screenPlayer.setAttribute('aria-label', film.querySelector('b').firstChild.textContent);
   requestedTime = chapter ? Number(chapter.hash.split('-')[1]) : 0;
-  if (autoplay || chapter) screenPlayer.preload = 'metadata';
+  screenPlayer.preload = 'metadata';
   if (chapter) {
     const archive = chapter.closest('details');
     if (archive) archive.open = true;
