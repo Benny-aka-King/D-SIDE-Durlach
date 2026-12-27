@@ -1,14 +1,14 @@
 # D-SIDE — 76227 Durlach
 
-**Unser Revier · Erste öffentliche Windows-Alpha · Build 21**
+**Unser Revier · Erste Windows-Alpha · Build 21**
 
 [![Die Pfinztalstraße nach dem Regen in Build 21](alpha/abend.webp)](https://benny-aka-king.github.io/D-SIDE-Durlach/)
 
-**Windows-Paket im Upload** · [Spielseite und Galerie](https://benny-aka-king.github.io/D-SIDE-Durlach/) · [Feedback geben](https://github.com/Benny-aka-King/D-SIDE-Durlach/issues/new/choose)
+[Windows-Alpha · Verfügbarkeit und Start](https://benny-aka-king.github.io/D-SIDE-Durlach/#spielen) · [Spielseite und Galerie](https://benny-aka-king.github.io/D-SIDE-Durlach/) · [Feedback geben](https://github.com/Benny-aka-King/D-SIDE-Durlach/issues/new/choose)
 
 Um 22:47 Uhr wirft ein Fremder eine rote Tasche in deinen BMW. Du sitzt seit Stunden im Verhör. Finde heraus, wer die Kamera an der Tanke geschnitten hat und warum die Leute auf dem Turmberg ausgerechnet dich brauchen.
 
-## Start in drei Schritten
+## Start nach Freigabe des Downloads
 
 1. **D-SIDE-21-Windows.zip** laden und komplett in einen beschreibbaren Ordner entpacken. Die automatisch erzeugten GitHub-Archive der Website enthalten kein Spiel.
 2. **D-SIDE.exe** öffnen. Beim ersten Start 1920 × 1080 im Fenster mit 30 FPS verwenden. Den gesamten Ordner zusammenlassen.

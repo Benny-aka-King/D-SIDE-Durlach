@@ -11,7 +11,8 @@
   <meta property="og:image" content="https://benny-aka-king.github.io/D-SIDE-Durlach/alpha/abend.webp">
   <link rel="preload" href="alpha/abend.webp" as="image">
   <link rel="stylesheet" href="alpha.css">
-  <script defer src="alpha.js"></script>
+  <script defer src="alpha.js?v=21.2"></script>
+  <script defer src="freigabe21.js"></script>
 </head>
 <body>
   <a class="skip" href="#filme">Direkt zu den Filmen</a>
@@ -27,7 +28,7 @@
       <nav aria-label="Hauptnavigation">
         <a href="#filme">Filme</a><a href="#story">Story</a><a href="#galerie">Stadt</a><a href="#stand">Roadmap</a>
       </nav>
-      <a class="external" href="#spielen">Spielen <svg><use href="#arrow"/></svg></a>
+      <a class="external" id="alpha-nav" href="#spielen">Windows <svg><use href="#arrow"/></svg></a>
     </div>
   </header>
   <main>
@@ -39,11 +40,11 @@
         <p class="subtitle">76227 <span>/</span> Unser Revier</p>
         <p class="hook">Dein BMW. Seine Beute. Um 22:47 Uhr wirft einer eine rote Tasche in deinen Wagen. Du sitzt da längst im Verhör.</p>
         <div class="actions">
-          <a class="cta" href="#spielen">Windows-Alpha <span>Vorschau</span></a>
-          <a class="cta ghost" href="#salva"><svg><use href="#play"/></svg> Salva <span>0:38</span></a>
-        </div><a class="setup" href="#spielen">Spiel starten &amp; Tasten ansehen →</a>
+          <a class="cta" href="#salva"><svg><use href="#play"/></svg> Turmbergbahn <span>0:38</span></a>
+          <a class="cta ghost" href="#aba"><svg><use href="#play"/></svg> Aba <span>0:26</span></a>
+        </div><a class="setup" id="setup-link" href="#spielen">Zur Windows-Alpha &amp; Steuerung →</a>
       </div>
-      <div class="wrap strip"><span>Windows 64-Bit <i>/</i> Einzelspieler</span><span>Erste öffentliche Alpha <i>/</i> Build 21</span></div>
+      <div class="wrap strip"><span>Windows 64-Bit <i>/</i> Einzelspieler</span><span>Windows-Alpha <i>/</i> Build 21</span></div>
     </section>
     <section class="wrap chapter" id="filme" aria-labelledby="film-title">
       <div class="section-title"><p class="eyebrow">01 <span class="line"></span> Spielaufnahmen · Build 21 und Archiv</p>
@@ -77,7 +78,7 @@
           <a href="#gameplay-94"><time>1:34</time>Turmberg</a>
         </nav>
       </div>
-      <noscript><p>Weitere Filme als MP4 · <a href="video/Spielstart.mp4">Spielstart</a> · <a href="video/Gameplay-Tour.mp4">Gameplay</a> · <a href="video/Marktplatz.mp4">Markt</a> · <a href="video/Turmberg.mp4">Turmberg</a></p></noscript>
+      <noscript><p>Weitere Filme als MP4 · <a href="alpha/Aba.mp4">Schlüsselshop</a> · <a href="video/Trailer.mp4">Archivtrailer</a> · <a href="video/Spielstart.mp4">Spielstart</a> · <a href="video/Gameplay-Tour.mp4">Gameplay</a> · <a href="video/Marktplatz.mp4">Markt</a> · <a href="video/Turmberg.mp4">Turmberg</a></p></noscript>
     </section>
     <section id="story" class="story" aria-labelledby="story-title">
       <div class="wrap story-grid">
@@ -106,7 +107,9 @@
     <aside class="wrap about" id="spielen" aria-labelledby="about-title">
       <div><p class="eyebrow">04 <span class="line"></span> Build 21 · PC</p>
         <h2 id="about-title">Deine erste<br>Runde.</h2><p>Für erwachsene Testspieler. Unsignierte Windows-Alpha, Einzelspieler, deutsche Dialoge.</p>
-        <a class="cta" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/releases">Zur Release-Seite ↗</a><p>Das Windows-Paket wird gerade hochgeladen.</p>
+        <p id="package-info" aria-live="polite">Der Download für Build 21 ist noch in Vorbereitung. Beide Spielaufnahmen kannst du jetzt ansehen.</p>
+        <a id="windows-zip" class="cta" hidden style="display:none">ZIP herunterladen ↓ <span>1,10 GB</span></a>
+        <p><a class="setup" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/releases">Versionen auf GitHub ↗</a></p>
         
       </div>
       <div><h3>Los geht’s am Revier.</h3>
@@ -123,7 +126,7 @@
       <div class="row"><h3>In der Alpha</h3><p>Emres Fall mit dem Rappen und Salva, der zweite Auftrag „Zwei Wagen“, Gespräche im Typic und in Murat’s Bar, der Dietrich bei Aba und die Dealer im Schlossgarten. Drei lokale Profile sichern auch Geld, Inventar, Aufgaben und Position.</p></div>
       <div class="row"><h3>Auf der Karte</h3><p>37 Ziele führen dich durch Durlach. Schau am Markt, an der Karlsburg, beim Basler Tor und am Turmbergbad vorbei. Weiter draußen liegen die Ottostraße, der Rote Platz in Durlach-Aue, Jet und Aral, Autoböhler, Aldi mit Parkplatz, das Pfaff-Areal und der Bahnhof. Einige Orte dienen bisher als Kulisse.</p></div>
       <div class="row"><h3>Als Nächstes</h3><p>Flüssigere Kämpfe, ausdrucksstärkere Gesichter und Hände, gleichbleibende Stimmen, kürzere Wartezeiten und mehr begehbare Läden. Das Radio spielt bislang sechs Instrumentals. Englische Rap-Vocals über Durlach sind geplant.</p></div>
-      <div class="row" id="mitmachen"><h3>Du kennst die Ecke?</h3><div><p>Welche Fassade stimmt noch nicht? Wo kommst du in der Mission nicht weiter? Schreib uns den Ort, die letzte Aktion und was dann passiert ist.</p><a class="textlink" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/issues/new/choose">Fehler melden oder Idee schicken ↗</a></div></div>
+      <div class="row" id="mitmachen"><h3>Du kennst die Ecke?</h3><div><p>Welche Fassade stimmt noch nicht? Wo kommst du in der Mission nicht weiter? Schreib uns den Ort, die letzte Aktion und was dann passiert ist. Die Meldung ist öffentlich. Lass private Daten und vollständige Protokolle weg.</p><a class="textlink" href="https://github.com/Benny-aka-King/D-SIDE-Durlach/issues/new/choose">Fehler melden oder Idee schicken ↗</a></div></div>
       <p class="disclaimer">D-SIDE spielt im Spätsommer 2024. Straßen und Gebäude sind für das Spiel vereinfacht. Alle Personen und Ereignisse sind erfunden. Reale Geschäfte und ihre Beschäftigten sind an der Handlung nicht beteiligt.</p>
     </section>
   </main>

@@ -51,13 +51,16 @@ function selectFilm(hash, autoplay) {
   screenPlayer.setAttribute('aria-label', film.querySelector('b').firstChild.textContent);
   requestedTime = chapter ? Number(chapter.hash.split('-')[1]) : 0;
   if (autoplay || chapter) screenPlayer.preload = 'metadata';
-  if (changed || (chapter && !screenPlayer.readyState)) screenPlayer.load();
+  if (chapter && !changed && !screenPlayer.readyState) screenPlayer.load();
   seek();
   for (const a of playlist) {
     if (a === film) a.setAttribute('aria-current', 'true');
     else a.removeAttribute('aria-current');
   }
-  $('#raw').href = src;
+  const raw = $('#raw').cloneNode(true);
+  raw.setAttribute('href', src);
+  raw.setAttribute('aria-label', film.querySelector('b').firstChild.textContent + ' als MP4 öffnen');
+  $('#raw').replaceWith(raw);
   $('#context').textContent = descriptions[playlist.indexOf(film)];
   if (autoplay) screenPlayer.play().catch(() => {});
   screenPlayer.scrollIntoView({block:'start',behavior:autoplay?'auto':'instant'});
